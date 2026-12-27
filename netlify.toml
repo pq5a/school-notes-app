@@ -1,0 +1,3 @@
+[build]
+  command = "test -f public/index.html"
+  publish = "public"
